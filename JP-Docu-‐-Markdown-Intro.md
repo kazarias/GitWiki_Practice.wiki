@@ -24,4 +24,10 @@ GitWiki doesn't have a magic button. Sad times. Gotta build it yourself like so:
 1. [Headings](#headings)
 2. [Tables](#tables)
 3. [Images and Files](#images-and-files)
- 
+
+# YouTube Image Links
+<div align="left">
+      <a href="https://www.youtube.com//watch?v=HHsr-KJChWA">
+          <img src="https://img.youtube.com/vi/HHsr-KJChWA/0.jpg" style="width: 100%;">
+      </a>
+</div>
