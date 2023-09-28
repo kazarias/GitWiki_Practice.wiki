@@ -1,14 +1,12 @@
-# Heading 1
+# H1
+## H2
+### H3
 
-Here's some text.
+Body text doesn't need any symbols.
 
-Here's how to code a table in Markdown:
-| Column Heading 1 | Column Heading 2 |
+Tables are coded like this:
+| Column 1 Heading | Column 2 Heading |
 ---|---
-| Item 1 column 1 | Item 1 column 2 |
-| Item 2 column 1 | Item 2 column 2 |
-| Item 3 column 1 | Item 3 column 2 |
-
-## Heading 2
-
-### Heading 3
+| Item 1 c1 | Item 1 c2 |
+| Item 2 c1 | Item 2 c2 |
+| Item 3 c1 | Item 3 c2 |
