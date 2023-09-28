@@ -4,7 +4,7 @@
 
 Body text doesn't need any symbols.
 
-## Tables
+# Tables
 
 Tables are coded like this:
 | Column 1 Heading | Column 2 Heading |
